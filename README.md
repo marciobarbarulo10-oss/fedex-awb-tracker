@@ -4,7 +4,7 @@ Sistema de rastreamento automático de remessas internacionais via API oficial F
 
 Desenvolvido para operações de importação com múltiplos AWBs simultâneos.
 
-![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat&logo=python&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green?style=flat) ![Status](https://img.shields.io/badge/Status-Active-success?style=flat) ![FedEx API](https://img.shields.io/badge/FedEx-Official%20API-4D148C?style=flat)
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat&logo=python&logoColor=white) ![Status](https://img.shields.io/badge/Status-Active-success?style=flat) ![FedEx API](https://img.shields.io/badge/FedEx-Official%20API-4D148C?style=flat)
 ---
 
 ## ✨ O que o sistema faz
@@ -132,9 +132,3 @@ Python · FedEx Track API · pandas · openpyxl · tqdm · HTML/JS puro · servi
 - ETA estimado por região de origem
 - Detecção de mudanças entre consultas
 - Cálculo de dias úteis brasileiros com feriados móveis
-
----
-
-## 📄 Licença
-
-MIT
