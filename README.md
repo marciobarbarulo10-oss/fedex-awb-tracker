@@ -2,7 +2,7 @@
 
 Sistema de rastreamento automático de remessas internacionais via API oficial FedEx, com dashboard web interativo, relatórios Excel, alertas de atraso e identidade visual personalizada.
 
-Desenvolvido sob medida para operações de importação de medicamentos com múltiplos AWBs simultâneos.
+Desenvolvido para operações de importação com múltiplos AWBs simultâneos.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat&logo=python&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green?style=flat) ![Status](https://img.shields.io/badge/Status-Active-success?style=flat) ![FedEx API](https://img.shields.io/badge/FedEx-Official%20API-4D148C?style=flat)
 ---
@@ -47,7 +47,7 @@ Desenvolvido sob medida para operações de importação de medicamentos com mú
 - Relatório mensal com sparkline de volume e análise de lead time por região
 - Relatório por período personalizado
 - Countdown regressivo para a próxima atualização automática
-- Tema visual personalizado (pink `#E91E8C` + grafite `#2D3A4A`)
+- Tema visual personalizado (paleta configurável)
 
 ---
 
@@ -56,7 +56,7 @@ Desenvolvido sob medida para operações de importação de medicamentos com mú
 ### Windows — um clique
 
 1. Baixe e extraia os arquivos em uma pasta (ex: `C:\FedExTracker`)
-2. Clique com o botão direito em `instalar.bat` → **Executar como administrador**
+2. Clique com o botão direito em `iniciar.bat` → **Executar como administrador**
 3. O instalador configura Python e dependências automaticamente
 4. Um atalho será criado na Área de Trabalho
 
@@ -86,10 +86,10 @@ Para alterar depois: acesse `http://localhost:8888/config` com o sistema rodando
 ```
 fedex-awb-tracker/
 ├── fedex_api_oficial.py            # Script principal
-├── aplicar_tema_medicsupply.py     # Patch de tema visual
-├── instalar.bat                    # Instalador Windows
+├── iniciar.bat                     # Inicia o sistema (Windows)
 ├── requirements.txt                # Dependências
 ├── awbs.xlsx                       # Sua lista de AWBs (não incluído)
+├── .gitattributes
 ├── .gitignore
 └── README.md
 ```
@@ -113,11 +113,10 @@ Python · FedEx Track API · pandas · openpyxl · tqdm · HTML/JS puro · servi
 ## 📋 Changelog
 
 ### v4.0 — Março 2026
-- Tema visual personalizado aplicado (Medicsupply Edition)
-- Script `aplicar_tema_medicsupply.py` para aplicação do tema sem edição manual
+- Tema visual customizável
 - Dashboard migrado para modo claro com paleta de marca
 - Header e rodapé com identidade visual completa
-- Hover, badges e filtros ativos no padrão da marca (pink `#E91E8C` + grafite `#2D3A4A`)
+- Hover, badges e filtros ativos no padrão da marca (paleta configurável)
 
 ### v3.0
 - Relatório executivo semanal em HTML
